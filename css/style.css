@@ -312,3 +312,37 @@ h1 em, h2 em { color: var(--gold); font-weight: 500; }
     height: 260px;
   }
 }
+
+/* LOGO OFICIAL DO RESTAURANTE */
+
+.brand {
+  display: flex;
+  align-items: center;
+}
+
+.brand img {
+  display: block;
+  width: auto;
+  height: 65px;
+  max-width: 190px;
+  object-fit: contain;
+}
+
+.brand-footer img {
+  height: 52px;
+  max-width: 160px;
+}
+
+/* AJUSTE PARA CELULARES */
+
+@media (max-width: 600px) {
+  .brand img {
+    height: 54px;
+    max-width: 155px;
+  }
+
+  .brand-footer img {
+    height: 46px;
+    max-width: 145px;
+  }
+}
